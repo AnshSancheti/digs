@@ -1,0 +1,1598 @@
+[
+{
+"name": "77 St",
+"lines": [
+"R"
+],
+"lat": 40.629742,
+"lon": -74.02551,
+"line_name": "4th Av"
+},
+{
+"name": "Franklin Av",
+"lines": [
+"S"
+],
+"lat": 40.680596,
+"lon": -73.955827,
+"line_name": "Franklin Shuttle"
+},
+{
+"name": "Junius St",
+"lines": [
+"3"
+],
+"lat": 40.663515,
+"lon": -73.902447,
+"line_name": "Eastern Pky"
+},
+{
+"name": "Myrtle Av",
+"lines": [
+"M",
+"J",
+"Z"
+],
+"lat": 40.697207,
+"lon": -73.935657,
+"line_name": "Jamaica"
+},
+{
+"name": "Avenue N",
+"lines": [
+"F"
+],
+"lat": 40.61514,
+"lon": -73.974197,
+"line_name": "6th Av - Culver"
+},
+{
+"name": "Hoyt St",
+"lines": [
+"2",
+"3"
+],
+"lat": 40.690545,
+"lon": -73.985065,
+"line_name": "Eastern Pky"
+},
+{
+"name": "Neptune Av",
+"lines": [
+"F"
+],
+"lat": 40.581011,
+"lon": -73.974574,
+"line_name": "6th Av - Culver"
+},
+{
+"name": "Avenue U",
+"lines": [
+"N"
+],
+"lat": 40.597473,
+"lon": -73.979137,
+"line_name": "Sea Beach"
+},
+{
+"name": "Bay Pkwy",
+"lines": [
+"F"
+],
+"lat": 40.620769,
+"lon": -73.975264,
+"line_name": "6th Av - Culver"
+},
+{
+"name": "25 Av",
+"lines": [
+"D"
+],
+"lat": 40.597704,
+"lon": -73.986829,
+"line_name": "West End"
+},
+{
+"name": "Marcy Av",
+"lines": [
+"M",
+"J",
+"Z"
+],
+"lat": 40.708359,
+"lon": -73.957757,
+"line_name": "Jamaica"
+},
+{
+"name": "Jay St-MetroTech",
+"lines": [
+"A",
+"C",
+"F"
+],
+"lat": 40.692338,
+"lon": -73.987342,
+"line_name": "8th Av - Fulton St"
+},
+{
+"name": "45 St",
+"lines": [
+"R"
+],
+"lat": 40.648939,
+"lon": -74.010006,
+"line_name": "4th Av"
+},
+{
+"name": "Liberty Av",
+"lines": [
+"C"
+],
+"lat": 40.674542,
+"lon": -73.896548,
+"line_name": "8th Av - Fulton St"
+},
+{
+"name": "Classon Av",
+"lines": [
+"G"
+],
+"lat": 40.688873,
+"lon": -73.96007,
+"line_name": "Crosstown"
+},
+{
+"name": "Cortelyou Rd",
+"lines": [
+"Q"
+],
+"lat": 40.640927,
+"lon": -73.963891,
+"line_name": "Broadway - Brighton"
+},
+{
+"name": "79 St",
+"lines": [
+"D"
+],
+"lat": 40.613501,
+"lon": -74.00061,
+"line_name": "West End"
+},
+{
+"name": "Metropolitan Av",
+"lines": [
+"G"
+],
+"lat": 40.712792,
+"lon": -73.951418,
+"line_name": "Crosstown"
+},
+{
+"name": "Broadway Junction",
+"lines": [
+"A",
+"C"
+],
+"lat": 40.678334,
+"lon": -73.905316,
+"line_name": "8th Av - Fulton St"
+},
+{
+"name": "Newkirk Av-Little Haiti",
+"lines": [
+"2",
+"5"
+],
+"lat": 40.639967,
+"lon": -73.948411,
+"line_name": "Nostrand"
+},
+{
+"name": "Jefferson St",
+"lines": [
+"L"
+],
+"lat": 40.706607,
+"lon": -73.922913,
+"line_name": "Canarsie"
+},
+{
+"name": "Cleveland St",
+"lines": [
+"J"
+],
+"lat": 40.679947,
+"lon": -73.884639,
+"line_name": "Jamaica"
+},
+{
+"name": "Grant Av",
+"lines": [
+"A"
+],
+"lat": 40.677044,
+"lon": -73.86505,
+"line_name": "Liberty Av"
+},
+{
+"name": "Avenue M",
+"lines": [
+"Q"
+],
+"lat": 40.617618,
+"lon": -73.959399,
+"line_name": "Broadway - Brighton"
+},
+{
+"name": "Eastern Pkwy-Brooklyn Museum",
+"lines": [
+"2",
+"3"
+],
+"lat": 40.671987,
+"lon": -73.964375,
+"line_name": "Eastern Pky"
+},
+{
+"name": "Beverley Rd",
+"lines": [
+"Q"
+],
+"lat": 40.644031,
+"lon": -73.964492,
+"line_name": "Broadway - Brighton"
+},
+{
+"name": "Kings Hwy",
+"lines": [
+"N"
+],
+"lat": 40.603923,
+"lon": -73.980353,
+"line_name": "Sea Beach"
+},
+{
+"name": "Lorimer St",
+"lines": [
+"L"
+],
+"lat": 40.714063,
+"lon": -73.950275,
+"line_name": "Canarsie"
+},
+{
+"name": "Nostrand Av",
+"lines": [
+"A",
+"C"
+],
+"lat": 40.680438,
+"lon": -73.950426,
+"line_name": "8th Av - Fulton St"
+},
+{
+"name": "Fort Hamilton Pkwy",
+"lines": [
+"N"
+],
+"lat": 40.631386,
+"lon": -74.005351,
+"line_name": "Sea Beach"
+},
+{
+"name": "Central Av",
+"lines": [
+"M"
+],
+"lat": 40.697857,
+"lon": -73.927397,
+"line_name": "Myrtle Av"
+},
+{
+"name": "Sterling St",
+"lines": [
+"2",
+"5"
+],
+"lat": 40.662742,
+"lon": -73.95085,
+"line_name": "Nostrand"
+},
+{
+"name": "Smith-9 Sts",
+"lines": [
+"F",
+"G"
+],
+"lat": 40.67358,
+"lon": -73.995959,
+"line_name": "6th Av - Culver"
+},
+{
+"name": "DeKalb Av",
+"lines": [
+"B",
+"Q",
+"R"
+],
+"lat": 40.690635,
+"lon": -73.981824,
+"line_name": "Broadway - Brighton"
+},
+{
+"name": "Atlantic Av",
+"lines": [
+"L"
+],
+"lat": 40.675345,
+"lon": -73.903097,
+"line_name": "Canarsie"
+},
+{
+"name": "Jay St-MetroTech",
+"lines": [
+"R"
+],
+"lat": 40.69218,
+"lon": -73.985942,
+"line_name": "Broadway"
+},
+{
+"name": "Nevins St",
+"lines": [
+"2",
+"3",
+"4",
+"5"
+],
+"lat": 40.688246,
+"lon": -73.980492,
+"line_name": "Eastern Pky"
+},
+{
+"name": "Sutter Av",
+"lines": [
+"L"
+],
+"lat": 40.669367,
+"lon": -73.901975,
+"line_name": "Canarsie"
+},
+{
+"name": "Atlantic Av-Barclays Ctr",
+"lines": [
+"B",
+"Q"
+],
+"lat": 40.68446,
+"lon": -73.97689,
+"line_name": "Broadway - Brighton"
+},
+{
+"name": "Church Av",
+"lines": [
+"F",
+"G"
+],
+"lat": 40.644041,
+"lon": -73.979678,
+"line_name": "6th Av - Culver"
+},
+{
+"name": "W 8 St-NY Aquarium",
+"lines": [
+"F",
+"Q"
+],
+"lat": 40.576127,
+"lon": -73.975939,
+"line_name": "Broadway - Brighton"
+},
+{
+"name": "Avenue P",
+"lines": [
+"F"
+],
+"lat": 40.608944,
+"lon": -73.973022,
+"line_name": "6th Av - Culver"
+},
+{
+"name": "Bay Pkwy",
+"lines": [
+"D"
+],
+"lat": 40.601875,
+"lon": -73.993728,
+"line_name": "West End"
+},
+{
+"name": "Pennsylvania Av",
+"lines": [
+"3"
+],
+"lat": 40.664635,
+"lon": -73.894895,
+"line_name": "Eastern Pky"
+},
+{
+"name": "Broadway",
+"lines": [
+"G"
+],
+"lat": 40.706092,
+"lon": -73.950308,
+"line_name": "Crosstown"
+},
+{
+"name": "Neck Rd",
+"lines": [
+"Q"
+],
+"lat": 40.595246,
+"lon": -73.955161,
+"line_name": "Broadway - Brighton"
+},
+{
+"name": "Bay Ridge Av",
+"lines": [
+"R"
+],
+"lat": 40.634967,
+"lon": -74.023377,
+"line_name": "4th Av"
+},
+{
+"name": "Coney Island-Stillwell Av",
+"lines": [
+"D",
+"F",
+"N",
+"Q"
+],
+"lat": 40.577422,
+"lon": -73.981233,
+"line_name": "Sea Beach / West End / Culver / Brighton"
+},
+{
+"name": "Canarsie-Rockaway Pkwy",
+"lines": [
+"L"
+],
+"lat": 40.646654,
+"lon": -73.90185,
+"line_name": "Canarsie"
+},
+{
+"name": "Grand Army Plaza",
+"lines": [
+"2",
+"3"
+],
+"lat": 40.675235,
+"lon": -73.971046,
+"line_name": "Eastern Pky"
+},
+{
+"name": "Kosciuszko St",
+"lines": [
+"J"
+],
+"lat": 40.693342,
+"lon": -73.928814,
+"line_name": "Jamaica"
+},
+{
+"name": "Knickerbocker Av",
+"lines": [
+"M"
+],
+"lat": 40.698664,
+"lon": -73.919711,
+"line_name": "Myrtle Av"
+},
+{
+"name": "71 St",
+"lines": [
+"D"
+],
+"lat": 40.619589,
+"lon": -73.998864,
+"line_name": "West End"
+},
+{
+"name": "Crown Hts-Utica Av",
+"lines": [
+"3",
+"4"
+],
+"lat": 40.668897,
+"lon": -73.932942,
+"line_name": "Eastern Pky"
+},
+{
+"name": "Van Siclen Av",
+"lines": [
+"J",
+"Z"
+],
+"lat": 40.678024,
+"lon": -73.891688,
+"line_name": "Jamaica"
+},
+{
+"name": "Graham Av",
+"lines": [
+"L"
+],
+"lat": 40.714565,
+"lon": -73.944053,
+"line_name": "Canarsie"
+},
+{
+"name": "36 St",
+"lines": [
+"D",
+"N",
+"R"
+],
+"lat": 40.655144,
+"lon": -74.003549,
+"line_name": "4th Av"
+},
+{
+"name": "Euclid Av",
+"lines": [
+"A",
+"C"
+],
+"lat": 40.675377,
+"lon": -73.872106,
+"line_name": "8th Av - Fulton St"
+},
+{
+"name": "Avenue J",
+"lines": [
+"Q"
+],
+"lat": 40.625039,
+"lon": -73.960803,
+"line_name": "Broadway - Brighton"
+},
+{
+"name": "Beverly Rd",
+"lines": [
+"2",
+"5"
+],
+"lat": 40.645098,
+"lon": -73.948959,
+"line_name": "Nostrand"
+},
+{
+"name": "Hewes St",
+"lines": [
+"M",
+"J"
+],
+"lat": 40.70687,
+"lon": -73.953431,
+"line_name": "Jamaica"
+},
+{
+"name": "Morgan Av",
+"lines": [
+"L"
+],
+"lat": 40.706152,
+"lon": -73.933147,
+"line_name": "Canarsie"
+},
+{
+"name": "Kingston Av",
+"lines": [
+"3"
+],
+"lat": 40.669399,
+"lon": -73.942161,
+"line_name": "Eastern Pky"
+},
+{
+"name": "Cypress Hills",
+"lines": [
+"J"
+],
+"lat": 40.689941,
+"lon": -73.87255,
+"line_name": "Jamaica"
+},
+{
+"name": "High St",
+"lines": [
+"A",
+"C"
+],
+"lat": 40.699337,
+"lon": -73.990531,
+"line_name": "8th Av - Fulton St"
+},
+{
+"name": "Wilson Av",
+"lines": [
+"L"
+],
+"lat": 40.688764,
+"lon": -73.904046,
+"line_name": "Canarsie"
+},
+{
+"name": "Bedford-Nostrand Avs",
+"lines": [
+"G"
+],
+"lat": 40.689627,
+"lon": -73.953522,
+"line_name": "Crosstown"
+},
+{
+"name": "Livonia Av",
+"lines": [
+"L"
+],
+"lat": 40.664038,
+"lon": -73.900571,
+"line_name": "Canarsie"
+},
+{
+"name": "Carroll St",
+"lines": [
+"F",
+"G"
+],
+"lat": 40.680303,
+"lon": -73.995048,
+"line_name": "6th Av - Culver"
+},
+{
+"name": "President St-Medgar Evers College",
+"lines": [
+"2",
+"5"
+],
+"lat": 40.667883,
+"lon": -73.950683,
+"line_name": "Nostrand"
+},
+{
+"name": "Ditmas Av",
+"lines": [
+"F"
+],
+"lat": 40.636119,
+"lon": -73.978172,
+"line_name": "6th Av - Culver"
+},
+{
+"name": "Kings Hwy",
+"lines": [
+"F"
+],
+"lat": 40.603217,
+"lon": -73.972361,
+"line_name": "6th Av - Culver"
+},
+{
+"name": "Atlantic Av-Barclays Ctr",
+"lines": [
+"D",
+"N",
+"R"
+],
+"lat": 40.683666,
+"lon": -73.97881,
+"line_name": "4th Av"
+},
+{
+"name": "7 Av",
+"lines": [
+"B",
+"Q"
+],
+"lat": 40.67705,
+"lon": -73.972367,
+"line_name": "Broadway - Brighton"
+},
+{
+"name": "Sheepshead Bay",
+"lines": [
+"B",
+"Q"
+],
+"lat": 40.586896,
+"lon": -73.954155,
+"line_name": "Broadway - Brighton"
+},
+{
+"name": "9 Av",
+"lines": [
+"D"
+],
+"lat": 40.646292,
+"lon": -73.994324,
+"line_name": "West End"
+},
+{
+"name": "Kingston-Throop Avs",
+"lines": [
+"C"
+],
+"lat": 40.679921,
+"lon": -73.940858,
+"line_name": "8th Av - Fulton St"
+},
+{
+"name": "New Utrecht Av",
+"lines": [
+"N"
+],
+"lat": 40.624842,
+"lon": -73.996353,
+"line_name": "Sea Beach"
+},
+{
+"name": "Lafayette Av",
+"lines": [
+"C"
+],
+"lat": 40.686113,
+"lon": -73.973946,
+"line_name": "8th Av - Fulton St"
+},
+{
+"name": "Avenue U",
+"lines": [
+"Q"
+],
+"lat": 40.5993,
+"lon": -73.955929,
+"line_name": "Broadway - Brighton"
+},
+{
+"name": "25 St",
+"lines": [
+"R"
+],
+"lat": 40.660397,
+"lon": -73.998091,
+"line_name": "4th Av"
+},
+{
+"name": "Fulton St",
+"lines": [
+"G"
+],
+"lat": 40.687119,
+"lon": -73.975375,
+"line_name": "Crosstown"
+},
+{
+"name": "Borough Hall",
+"lines": [
+"4",
+"5"
+],
+"lat": 40.692404,
+"lon": -73.990151,
+"line_name": "Eastern Pky"
+},
+{
+"name": "Prospect Park",
+"lines": [
+"B",
+"Q",
+"S"
+],
+"lat": 40.661614,
+"lon": -73.962246,
+"line_name": "Broadway - Brighton"
+},
+{
+"name": "18 Av",
+"lines": [
+"N"
+],
+"lat": 40.620671,
+"lon": -73.990414,
+"line_name": "Sea Beach"
+},
+{
+"name": "Gates Av",
+"lines": [
+"J",
+"Z"
+],
+"lat": 40.68963,
+"lon": -73.92227,
+"line_name": "Jamaica"
+},
+{
+"name": "Bergen St",
+"lines": [
+"F",
+"G"
+],
+"lat": 40.686145,
+"lon": -73.990862,
+"line_name": "6th Av - Culver"
+},
+{
+"name": "Utica Av",
+"lines": [
+"A",
+"C"
+],
+"lat": 40.679364,
+"lon": -73.930729,
+"line_name": "8th Av - Fulton St"
+},
+{
+"name": "Clark St",
+"lines": [
+"2",
+"3"
+],
+"lat": 40.697466,
+"lon": -73.993086,
+"line_name": "Clark St"
+},
+{
+"name": "Shepherd Av",
+"lines": [
+"C"
+],
+"lat": 40.67413,
+"lon": -73.88075,
+"line_name": "8th Av - Fulton St"
+},
+{
+"name": "59 St",
+"lines": [
+"N",
+"R"
+],
+"lat": 40.641362,
+"lon": -74.017881,
+"line_name": "4th Av"
+},
+{
+"name": "Avenue H",
+"lines": [
+"Q"
+],
+"lat": 40.62927,
+"lon": -73.961639,
+"line_name": "Broadway - Brighton"
+},
+{
+"name": "18 Av",
+"lines": [
+"F"
+],
+"lat": 40.629755,
+"lon": -73.976971,
+"line_name": "6th Av - Culver"
+},
+{
+"name": "Flushing Av",
+"lines": [
+"G"
+],
+"lat": 40.700377,
+"lon": -73.950234,
+"line_name": "Crosstown"
+},
+{
+"name": "62 St",
+"lines": [
+"D"
+],
+"lat": 40.626472,
+"lon": -73.996895,
+"line_name": "West End"
+},
+{
+"name": "Sutter Av-Rutland Rd",
+"lines": [
+"3"
+],
+"lat": 40.664717,
+"lon": -73.92261,
+"line_name": "Eastern Pky"
+},
+{
+"name": "Grand St",
+"lines": [
+"L"
+],
+"lat": 40.711926,
+"lon": -73.94067,
+"line_name": "Canarsie"
+},
+{
+"name": "Van Siclen Av",
+"lines": [
+"3"
+],
+"lat": 40.665449,
+"lon": -73.889395,
+"line_name": "Eastern Pky"
+},
+{
+"name": "Botanic Garden",
+"lines": [
+"S"
+],
+"lat": 40.670343,
+"lon": -73.959245,
+"line_name": "Franklin Shuttle"
+},
+{
+"name": "Bergen St",
+"lines": [
+"2",
+"3"
+],
+"lat": 40.680829,
+"lon": -73.975098,
+"line_name": "Eastern Pky"
+},
+{
+"name": "Myrtle-Wyckoff Avs",
+"lines": [
+"M"
+],
+"lat": 40.69943,
+"lon": -73.912385,
+"line_name": "Myrtle Av"
+},
+{
+"name": "7 Av",
+"lines": [
+"F",
+"G"
+],
+"lat": 40.666271,
+"lon": -73.980305,
+"line_name": "6th Av - Culver"
+},
+{
+"name": "Church Av",
+"lines": [
+"2",
+"5"
+],
+"lat": 40.650843,
+"lon": -73.949575,
+"line_name": "Nostrand"
+},
+{
+"name": "Alabama Av",
+"lines": [
+"J",
+"Z"
+],
+"lat": 40.676992,
+"lon": -73.898654,
+"line_name": "Jamaica"
+},
+{
+"name": "Bushwick Av-Aberdeen St",
+"lines": [
+"L"
+],
+"lat": 40.682829,
+"lon": -73.905249,
+"line_name": "Canarsie"
+},
+{
+"name": "Union St",
+"lines": [
+"R"
+],
+"lat": 40.677316,
+"lon": -73.98311,
+"line_name": "4th Av"
+},
+{
+"name": "New Lots Av",
+"lines": [
+"L"
+],
+"lat": 40.658733,
+"lon": -73.899232,
+"line_name": "Canarsie"
+},
+{
+"name": "Avenue U",
+"lines": [
+"F"
+],
+"lat": 40.596063,
+"lon": -73.973357,
+"line_name": "6th Av - Culver"
+},
+{
+"name": "20 Av",
+"lines": [
+"D"
+],
+"lat": 40.604556,
+"lon": -73.998168,
+"line_name": "West End"
+},
+{
+"name": "Fort Hamilton Pkwy",
+"lines": [
+"D"
+],
+"lat": 40.640914,
+"lon": -73.994304,
+"line_name": "West End"
+},
+{
+"name": "15 St-Prospect Park",
+"lines": [
+"F",
+"G"
+],
+"lat": 40.660365,
+"lon": -73.979493,
+"line_name": "6th Av - Culver"
+},
+{
+"name": "Greenpoint Av",
+"lines": [
+"G"
+],
+"lat": 40.731352,
+"lon": -73.954449,
+"line_name": "Crosstown"
+},
+{
+"name": "Brighton Beach",
+"lines": [
+"B",
+"Q"
+],
+"lat": 40.577621,
+"lon": -73.961376,
+"line_name": "Broadway - Brighton"
+},
+{
+"name": "Crescent St",
+"lines": [
+"J",
+"Z"
+],
+"lat": 40.683194,
+"lon": -73.873785,
+"line_name": "Jamaica"
+},
+{
+"name": "Parkside Av",
+"lines": [
+"Q"
+],
+"lat": 40.655292,
+"lon": -73.961495,
+"line_name": "Broadway - Brighton"
+},
+{
+"name": "Nostrand Av",
+"lines": [
+"3"
+],
+"lat": 40.669847,
+"lon": -73.950466,
+"line_name": "Eastern Pky"
+},
+{
+"name": "86 St",
+"lines": [
+"R"
+],
+"lat": 40.622687,
+"lon": -74.028398,
+"line_name": "4th Av"
+},
+{
+"name": "Clinton-Washington Avs",
+"lines": [
+"C"
+],
+"lat": 40.683263,
+"lon": -73.965838,
+"line_name": "8th Av - Fulton St"
+},
+{
+"name": "Ralph Av",
+"lines": [
+"C"
+],
+"lat": 40.678822,
+"lon": -73.920786,
+"line_name": "8th Av - Fulton St"
+},
+{
+"name": "Bay 50 St",
+"lines": [
+"D"
+],
+"lat": 40.588841,
+"lon": -73.983765,
+"line_name": "West End"
+},
+{
+"name": "Broadway Junction",
+"lines": [
+"J",
+"Z"
+],
+"lat": 40.679498,
+"lon": -73.904512,
+"line_name": "Jamaica"
+},
+{
+"name": "Myrtle-Wyckoff Avs",
+"lines": [
+"L"
+],
+"lat": 40.699814,
+"lon": -73.911586,
+"line_name": "Canarsie"
+},
+{
+"name": "Lorimer St",
+"lines": [
+"M",
+"J"
+],
+"lat": 40.703869,
+"lon": -73.947408,
+"line_name": "Jamaica"
+},
+{
+"name": "Hoyt-Schermerhorn Sts",
+"lines": [
+"A",
+"C",
+"G"
+],
+"lat": 40.688484,
+"lon": -73.985001,
+"line_name": "8th Av - Fulton St"
+},
+{
+"name": "20 Av",
+"lines": [
+"N"
+],
+"lat": 40.61741,
+"lon": -73.985026,
+"line_name": "Sea Beach"
+},
+{
+"name": "Clinton-Washington Avs",
+"lines": [
+"G"
+],
+"lat": 40.688089,
+"lon": -73.966839,
+"line_name": "Crosstown"
+},
+{
+"name": "Halsey St",
+"lines": [
+"J"
+],
+"lat": 40.68637,
+"lon": -73.916559,
+"line_name": "Jamaica"
+},
+{
+"name": "86 St",
+"lines": [
+"N"
+],
+"lat": 40.592721,
+"lon": -73.97823,
+"line_name": "Sea Beach"
+},
+{
+"name": "Saratoga Av",
+"lines": [
+"3"
+],
+"lat": 40.661453,
+"lon": -73.916327,
+"line_name": "Eastern Pky"
+},
+{
+"name": "Borough Hall",
+"lines": [
+"2",
+"3"
+],
+"lat": 40.693219,
+"lon": -73.989998,
+"line_name": "Clark St"
+},
+{
+"name": "Montrose Av",
+"lines": [
+"L"
+],
+"lat": 40.707739,
+"lon": -73.93985,
+"line_name": "Canarsie"
+},
+{
+"name": "New Lots Av",
+"lines": [
+"3"
+],
+"lat": 40.666235,
+"lon": -73.884079,
+"line_name": "Eastern Pky"
+},
+{
+"name": "Myrtle-Willoughby Avs",
+"lines": [
+"G"
+],
+"lat": 40.694568,
+"lon": -73.949046,
+"line_name": "Crosstown"
+},
+{
+"name": "Van Siclen Av",
+"lines": [
+"C"
+],
+"lat": 40.67271,
+"lon": -73.890358,
+"line_name": "8th Av - Fulton St"
+},
+{
+"name": "Prospect Av",
+"lines": [
+"R"
+],
+"lat": 40.665414,
+"lon": -73.992872,
+"line_name": "4th Av"
+},
+{
+"name": "Park Pl",
+"lines": [
+"S"
+],
+"lat": 40.674772,
+"lon": -73.957624,
+"line_name": "Franklin Shuttle"
+},
+{
+"name": "Newkirk Plaza",
+"lines": [
+"B",
+"Q"
+],
+"lat": 40.635082,
+"lon": -73.962793,
+"line_name": "Broadway - Brighton"
+},
+{
+"name": "York St",
+"lines": [
+"F"
+],
+"lat": 40.701397,
+"lon": -73.986751,
+"line_name": "6th Av - Culver"
+},
+{
+"name": "Avenue I",
+"lines": [
+"F"
+],
+"lat": 40.625322,
+"lon": -73.976127,
+"line_name": "6th Av - Culver"
+},
+{
+"name": "55 St",
+"lines": [
+"D"
+],
+"lat": 40.631435,
+"lon": -73.995476,
+"line_name": "West End"
+},
+{
+"name": "Bay Pkwy",
+"lines": [
+"N"
+],
+"lat": 40.611815,
+"lon": -73.981848,
+"line_name": "Sea Beach"
+},
+{
+"name": "50 St",
+"lines": [
+"D"
+],
+"lat": 40.63626,
+"lon": -73.994791,
+"line_name": "West End"
+},
+{
+"name": "Bay Ridge-95 St",
+"lines": [
+"R"
+],
+"lat": 40.616622,
+"lon": -74.030876,
+"line_name": "4th Av"
+},
+{
+"name": "Nassau Av",
+"lines": [
+"G"
+],
+"lat": 40.724635,
+"lon": -73.951277,
+"line_name": "Crosstown"
+},
+{
+"name": "53 St",
+"lines": [
+"R"
+],
+"lat": 40.645069,
+"lon": -74.014034,
+"line_name": "4th Av"
+},
+{
+"name": "Rockaway Av",
+"lines": [
+"C"
+],
+"lat": 40.67834,
+"lon": -73.911946,
+"line_name": "8th Av - Fulton St"
+},
+{
+"name": "Kings Hwy",
+"lines": [
+"B",
+"Q"
+],
+"lat": 40.60867,
+"lon": -73.957734,
+"line_name": "Broadway - Brighton"
+},
+{
+"name": "Winthrop St",
+"lines": [
+"2",
+"5"
+],
+"lat": 40.656652,
+"lon": -73.9502,
+"line_name": "Nostrand"
+},
+{
+"name": "4 Av-9 St",
+"lines": [
+"F",
+"G"
+],
+"lat": 40.670272,
+"lon": -73.989779,
+"line_name": "6th Av - Culver"
+},
+{
+"name": "Fort Hamilton Pkwy",
+"lines": [
+"F",
+"G"
+],
+"lat": 40.650782,
+"lon": -73.975776,
+"line_name": "6th Av - Culver"
+},
+{
+"name": "Avenue X",
+"lines": [
+"F"
+],
+"lat": 40.58962,
+"lon": -73.97425,
+"line_name": "6th Av - Culver"
+},
+{
+"name": "DeKalb Av",
+"lines": [
+"L"
+],
+"lat": 40.703811,
+"lon": -73.918425,
+"line_name": "Canarsie"
+},
+{
+"name": "East 105 St",
+"lines": [
+"L"
+],
+"lat": 40.650573,
+"lon": -73.899485,
+"line_name": "Canarsie"
+},
+{
+"name": "18 Av",
+"lines": [
+"D"
+],
+"lat": 40.607954,
+"lon": -74.001736,
+"line_name": "West End"
+},
+{
+"name": "4 Av-9 St",
+"lines": [
+"R"
+],
+"lat": 40.670847,
+"lon": -73.988302,
+"line_name": "4th Av"
+},
+{
+"name": "Franklin Av-Medgar Evers College",
+"lines": [
+"2",
+"3",
+"4",
+"5"
+],
+"lat": 40.670682,
+"lon": -73.958131,
+"line_name": "Eastern Pky"
+},
+{
+"name": "Church Av",
+"lines": [
+"B",
+"Q"
+],
+"lat": 40.650527,
+"lon": -73.962982,
+"line_name": "Broadway - Brighton"
+},
+{
+"name": "Court St",
+"lines": [
+"R"
+],
+"lat": 40.6941,
+"lon": -73.991777,
+"line_name": "Broadway"
+},
+{
+"name": "Chauncey St",
+"lines": [
+"J",
+"Z"
+],
+"lat": 40.682893,
+"lon": -73.910456,
+"line_name": "Jamaica"
+},
+{
+"name": "Ocean Pkwy",
+"lines": [
+"Q"
+],
+"lat": 40.576312,
+"lon": -73.968501,
+"line_name": "Broadway - Brighton"
+},
+{
+"name": "Norwood Av",
+"lines": [
+"J",
+"Z"
+],
+"lat": 40.68141,
+"lon": -73.880039,
+"line_name": "Jamaica"
+},
+{
+"name": "Broadway Junction",
+"lines": [
+"L"
+],
+"lat": 40.678856,
+"lon": -73.90324,
+"line_name": "Canarsie"
+},
+{
+"name": "Franklin Av",
+"lines": [
+"C"
+],
+"lat": 40.68138,
+"lon": -73.956848,
+"line_name": "8th Av - Fulton St"
+},
+{
+"name": "8 Av",
+"lines": [
+"N"
+],
+"lat": 40.635064,
+"lon": -74.011719,
+"line_name": "Sea Beach"
+},
+{
+"name": "Atlantic Av-Barclays Ctr",
+"lines": [
+"2",
+"3",
+"4",
+"5"
+],
+"lat": 40.684359,
+"lon": -73.977666,
+"line_name": "Eastern Pky"
+},
+{
+"name": "Flatbush Av-Brooklyn College",
+"lines": [
+"2",
+"5"
+],
+"lat": 40.632836,
+"lon": -73.947642,
+"line_name": "Nostrand"
+},
+{
+"name": "Flushing Av",
+"lines": [
+"M",
+"J"
+],
+"lat": 40.70026,
+"lon": -73.941126,
+"line_name": "Jamaica"
+},
+{
+"name": "Bedford Av",
+"lines": [
+"L"
+],
+"lat": 40.717304,
+"lon": -73.956872,
+"line_name": "Canarsie"
+},
+{
+"name": "Rockaway Av",
+"lines": [
+"3"
+],
+"lat": 40.662549,
+"lon": -73.908946,
+"line_name": "Eastern Pky"
+}
+]
